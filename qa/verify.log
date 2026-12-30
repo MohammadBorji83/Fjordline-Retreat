@@ -1,0 +1,136 @@
+npm notice run fjordline-next@2.0.0 verify
+npm notice run npm run build && npm run typecheck && npm test && node qa/motion.mjs && node qa/screens.mjs && node qa/performance.mjs
+npm notice run fjordline-next@2.0.0 build
+npm notice run next build --webpack
+▲ Next.js 16.5.3 (webpack)
+✓ Running next.config.ts took 32ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.1s
+  Running TypeScript ...
+  Finished TypeScript in 2.5s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/12) ...
+  Generating static pages using 11 workers (3/12) 
+  Generating static pages using 11 workers (6/12) 
+  Generating static pages using 11 workers (9/12) 
+✓ Generating static pages using 11 workers (12/12) in 587ms
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /book
+├ ○ /dining
+├ ○ /experiences
+├ ○ /gallery
+├ ○ /icon.svg
+├ ○ /journal
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+└ ○ /stays
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
+npm notice run fjordline-next@2.0.0 typecheck
+npm notice run tsc --noEmit
+npm notice run fjordline-next@2.0.0 test
+npm notice run node qa/test.mjs
+✓ Running next.config.ts took 34ms
+PASS 1440 navigation, reduced motion, carousel wrap, empty filter, reset, details, gallery, preselection
+PASS 1440 invalid dates, closure, preservation, guest limits, missing stay, review, edit, totals, demo completion, restart
+PASS 1440 season filter, conditions, filtered lightbox arrows and focus return, local contact preview
+PASS 390 navigation, reduced motion, carousel wrap, empty filter, reset, details, gallery, preselection
+PASS 390 invalid dates, closure, preservation, guest limits, missing stay, review, edit, totals, demo completion, restart
+PASS 390 season filter, conditions, filtered lightbox arrows and focus return, local contact preview
+PASS 320 navigation, reduced motion, carousel wrap, empty filter, reset, details, gallery, preselection
+PASS 320 invalid dates, closure, preservation, guest limits, missing stay, review, edit, totals, demo completion, restart
+PASS 320 season filter, conditions, filtered lightbox arrows and focus return, local contact preview
+PASS Server-rendered headline and CTA with JavaScript disabled
+PASS Legacy redirects, 404, local sitemap and robots
+✓ Running next.config.ts took 31ms
+0 0 0 none
+320 0 0.5616 matrix(1.046, 0, 0, 1.046, 0, 11.0349)
+522 0 1 matrix(1.075, 0, 0, 1.075, 0, 18)
+2350 -1828 1 matrix(1.075, 0, 0, 1.075, 0, 18)
+320 0 0.5616 matrix(1.046, 0, 0, 1.046, 0, 11.0349)
+0 0 0 matrix(1, 0, 0, 1, 0, 0)
+300 -300 0 none
+270 -270 0 matrix(1.0112, 0, 0, 1.0112, 0, 16.1997)
+0 0 0 matrix(1, 0, 0, 1, 0, 0)
+/experiences {"previousDetached":true,"oldAnimationStyles":[],"frameEffects":4,"width":1440}
+/gallery {"previousDetached":true,"oldAnimationStyles":[],"frameEffects":13,"width":1440}
+/stays {"previousDetached":true,"oldAnimationStyles":[],"frameEffects":3,"width":1440}
+/dining {"previousDetached":true,"oldAnimationStyles":[],"frameEffects":3,"width":1440}
+/journal {"previousDetached":true,"oldAnimationStyles":[],"frameEffects":3,"width":1440}
+/book {"previousDetached":true,"oldAnimationStyles":[],"frameEffects":0,"width":1440}
+/ {"previousDetached":true,"oldAnimationStyles":[],"frameEffects":3,"width":1440,"motion":"1"}
+/stays {"previousDetached":true,"oldAnimationStyles":[],"frameEffects":3,"width":1440}
+/ {"previousDetached":true,"oldAnimationStyles":[],"frameEffects":3,"width":1440,"motion":"1"}
+Releases 9
+✓ Running next.config.ts took 129ms
+1440 checked []
+390 checked []
+320 checked []
+768 checked []
+1024 checked []
+1920 checked []
+Links: 33 Errors: 0
+✓ Running next.config.ts took 51ms
+{
+  width: 1440,
+  trial: 1,
+  lcp: 412,
+  shifts: 0.0023415100516278723,
+  hero: 'http://localhost:3000/assets/fjord.webp',
+  totalBodies: 1233981,
+  scriptGzipEstimate: 199809
+}
+{
+  width: 1440,
+  trial: 2,
+  lcp: 176,
+  shifts: 0.0023415100516278723,
+  hero: 'http://localhost:3000/assets/fjord.webp',
+  totalBodies: 1233981,
+  scriptGzipEstimate: 199809
+}
+{
+  width: 1440,
+  trial: 3,
+  lcp: 116,
+  shifts: 0.0023415100516278723,
+  hero: 'http://localhost:3000/assets/fjord.webp',
+  totalBodies: 1233981,
+  scriptGzipEstimate: 199809
+}
+{
+  width: 390,
+  trial: 1,
+  lcp: 204,
+  shifts: 0,
+  hero: 'http://localhost:3000/assets/fjord-phone.webp',
+  totalBodies: 1023377,
+  scriptGzipEstimate: 199809
+}
+{
+  width: 390,
+  trial: 2,
+  lcp: 144,
+  shifts: 0,
+  hero: 'http://localhost:3000/assets/fjord-phone.webp',
+  totalBodies: 1023377,
+  scriptGzipEstimate: 199809
+}
+{
+  width: 390,
+  trial: 3,
+  lcp: 152,
+  shifts: 0,
+  hero: 'http://localhost:3000/assets/fjord-phone.webp',
+  totalBodies: 1023377,
+  scriptGzipEstimate: 199809
+}

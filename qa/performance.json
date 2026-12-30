@@ -1,0 +1,1628 @@
+{
+  "time": "2026-12-30T21:20:51.017Z",
+  "version": "159.0.8154.113",
+  "mode": "Next production handler via Playwright in memory. Fresh Chrome contexts, warm server and image cache possible. No TCP or real transfer.",
+  "results": [
+    {
+      "width": 1440,
+      "trial": 1,
+      "lcp": 412,
+      "shifts": 0.0023415100516278723,
+      "hero": "http://localhost:3000/assets/fjord.webp",
+      "totalBodies": 1233981,
+      "scriptGzipEstimate": 199809,
+      "metrics": {
+        "shifts": 0.0023415100516278723,
+        "longTasks": [
+          69,
+          83
+        ],
+        "lcp": 412,
+        "element": "SPAN",
+        "image": "",
+        "hero": "http://localhost:3000/assets/fjord.webp",
+        "resources": [
+          [
+            "/assets/newsreader.woff2",
+            106,
+            31
+          ],
+          [
+            "/_next/static/css/161c519f6e18d02e.css",
+            107,
+            33
+          ],
+          [
+            "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+            107,
+            33
+          ],
+          [
+            "/_next/static/chunks/794-d4357088ac95d819.js",
+            107,
+            49
+          ],
+          [
+            "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+            107,
+            52
+          ],
+          [
+            "/_next/static/chunks/256-903d01929cc0af20.js",
+            107,
+            33
+          ],
+          [
+            "/_next/static/chunks/main-app-20449c604db41b35.js",
+            107,
+            35
+          ],
+          [
+            "/_next/static/chunks/app/page-872832271ad7c668.js",
+            107,
+            34
+          ],
+          [
+            "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+            107,
+            34
+          ],
+          [
+            "/assets/fjord.webp",
+            107,
+            46
+          ],
+          [
+            "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+            107,
+            35
+          ],
+          [
+            "/assets/suite.webp",
+            143,
+            88
+          ],
+          [
+            "/assets/dm-sans.woff2",
+            149,
+            81
+          ],
+          [
+            "/assets/italic.woff2",
+            151,
+            82
+          ],
+          [
+            "/_next/image?url=%2Fassets%2Fchair.webp&w=762&q=85",
+            239,
+            531
+          ],
+          [
+            "/icon.svg?1d1aed5cdcf4c704",
+            380,
+            94
+          ],
+          [
+            "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+            401,
+            62
+          ],
+          [
+            "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+            402,
+            60
+          ],
+          [
+            "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+            403,
+            58
+          ],
+          [
+            "/stays?_rsc=5CB68i4pnAekjehf",
+            416,
+            74
+          ],
+          [
+            "/stays?_rsc=Fra2CNsL6TnkNjhc",
+            508,
+            7
+          ],
+          [
+            "/_next/static/chunks/237-3f028872d1d16a3f.js",
+            517,
+            9
+          ],
+          [
+            "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+            517,
+            9
+          ]
+        ]
+      },
+      "resources": [
+        {
+          "path": "/",
+          "type": "document",
+          "bytes": 32943
+        },
+        {
+          "path": "/_next/static/css/161c519f6e18d02e.css",
+          "type": "stylesheet",
+          "bytes": 19332
+        },
+        {
+          "path": "/assets/newsreader.woff2",
+          "type": "font",
+          "bytes": 61704
+        },
+        {
+          "path": "/assets/fjord.webp",
+          "type": "image",
+          "bytes": 235602
+        },
+        {
+          "path": "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+          "type": "script",
+          "bytes": 3493,
+          "gzip": 1818
+        },
+        {
+          "path": "/_next/static/chunks/256-903d01929cc0af20.js",
+          "type": "script",
+          "bytes": 22014,
+          "gzip": 8234
+        },
+        {
+          "path": "/_next/static/chunks/app/page-872832271ad7c668.js",
+          "type": "script",
+          "bytes": 6279,
+          "gzip": 2807
+        },
+        {
+          "path": "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+          "type": "script",
+          "bytes": 779,
+          "gzip": 522
+        },
+        {
+          "path": "/_next/static/chunks/main-app-20449c604db41b35.js",
+          "type": "script",
+          "bytes": 513,
+          "gzip": 222
+        },
+        {
+          "path": "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+          "type": "script",
+          "bytes": 6568,
+          "gzip": 3161
+        },
+        {
+          "path": "/_next/static/chunks/794-d4357088ac95d819.js",
+          "type": "script",
+          "bytes": 244478,
+          "gzip": 68087
+        },
+        {
+          "path": "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+          "type": "script",
+          "bytes": 204653,
+          "gzip": 64302
+        },
+        {
+          "path": "/assets/suite.webp",
+          "type": "image",
+          "bytes": 62128
+        },
+        {
+          "path": "/assets/dm-sans.woff2",
+          "type": "font",
+          "bytes": 36220
+        },
+        {
+          "path": "/assets/italic.woff2",
+          "type": "font",
+          "bytes": 67528
+        },
+        {
+          "path": "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+          "type": "script",
+          "bytes": 2866,
+          "gzip": 1368
+        },
+        {
+          "path": "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+          "type": "script",
+          "bytes": 62362,
+          "gzip": 24896
+        },
+        {
+          "path": "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+          "type": "script",
+          "bytes": 52005,
+          "gzip": 19919
+        },
+        {
+          "path": "/icon.svg?1d1aed5cdcf4c704",
+          "type": "other",
+          "bytes": 221
+        },
+        {
+          "path": "/stays?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "bytes": 299
+        },
+        {
+          "path": "/stays?_rsc=Fra2CNsL6TnkNjhc",
+          "type": "fetch",
+          "bytes": 6880
+        },
+        {
+          "path": "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+          "type": "script",
+          "bytes": 3169,
+          "gzip": 1464
+        },
+        {
+          "path": "/_next/static/chunks/237-3f028872d1d16a3f.js",
+          "type": "script",
+          "bytes": 6827,
+          "gzip": 3009
+        },
+        {
+          "path": "/_next/image?url=%2Fassets%2Fchair.webp&w=762&q=85",
+          "type": "image",
+          "bytes": 95118
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "trial": 2,
+      "lcp": 176,
+      "shifts": 0.0023415100516278723,
+      "hero": "http://localhost:3000/assets/fjord.webp",
+      "totalBodies": 1233981,
+      "scriptGzipEstimate": 199809,
+      "metrics": {
+        "shifts": 0.0023415100516278723,
+        "longTasks": [
+          63,
+          73
+        ],
+        "lcp": 176,
+        "element": "SPAN",
+        "image": "",
+        "hero": "http://localhost:3000/assets/fjord.webp",
+        "resources": [
+          [
+            "/assets/newsreader.woff2",
+            18,
+            15
+          ],
+          [
+            "/_next/static/css/161c519f6e18d02e.css",
+            18,
+            23
+          ],
+          [
+            "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+            18,
+            27
+          ],
+          [
+            "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+            18,
+            53
+          ],
+          [
+            "/_next/static/chunks/794-d4357088ac95d819.js",
+            18,
+            55
+          ],
+          [
+            "/_next/static/chunks/main-app-20449c604db41b35.js",
+            18,
+            34
+          ],
+          [
+            "/_next/static/chunks/app/page-872832271ad7c668.js",
+            18,
+            35
+          ],
+          [
+            "/_next/static/chunks/256-903d01929cc0af20.js",
+            18,
+            43
+          ],
+          [
+            "/assets/fjord.webp",
+            18,
+            45
+          ],
+          [
+            "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+            18,
+            42
+          ],
+          [
+            "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+            18,
+            46
+          ],
+          [
+            "/assets/suite.webp",
+            47,
+            69
+          ],
+          [
+            "/assets/dm-sans.woff2",
+            53,
+            64
+          ],
+          [
+            "/assets/italic.woff2",
+            55,
+            69
+          ],
+          [
+            "/_next/image?url=%2Fassets%2Fchair.webp&w=762&q=85",
+            115,
+            21
+          ],
+          [
+            "/icon.svg?1d1aed5cdcf4c704",
+            239,
+            18
+          ],
+          [
+            "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+            262,
+            30
+          ],
+          [
+            "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+            263,
+            31
+          ],
+          [
+            "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+            263,
+            32
+          ],
+          [
+            "/stays?_rsc=5CB68i4pnAekjehf",
+            282,
+            20
+          ],
+          [
+            "/stays?_rsc=Fra2CNsL6TnkNjhc",
+            325,
+            8
+          ],
+          [
+            "/_next/static/chunks/237-3f028872d1d16a3f.js",
+            337,
+            12
+          ],
+          [
+            "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+            337,
+            12
+          ]
+        ]
+      },
+      "resources": [
+        {
+          "path": "/",
+          "type": "document",
+          "bytes": 32943
+        },
+        {
+          "path": "/_next/static/css/161c519f6e18d02e.css",
+          "type": "stylesheet",
+          "bytes": 19332
+        },
+        {
+          "path": "/assets/newsreader.woff2",
+          "type": "font",
+          "bytes": 61704
+        },
+        {
+          "path": "/assets/fjord.webp",
+          "type": "image",
+          "bytes": 235602
+        },
+        {
+          "path": "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+          "type": "script",
+          "bytes": 3493,
+          "gzip": 1818
+        },
+        {
+          "path": "/_next/static/chunks/main-app-20449c604db41b35.js",
+          "type": "script",
+          "bytes": 513,
+          "gzip": 222
+        },
+        {
+          "path": "/_next/static/chunks/app/page-872832271ad7c668.js",
+          "type": "script",
+          "bytes": 6279,
+          "gzip": 2807
+        },
+        {
+          "path": "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+          "type": "script",
+          "bytes": 779,
+          "gzip": 522
+        },
+        {
+          "path": "/_next/static/chunks/256-903d01929cc0af20.js",
+          "type": "script",
+          "bytes": 22014,
+          "gzip": 8234
+        },
+        {
+          "path": "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+          "type": "script",
+          "bytes": 6568,
+          "gzip": 3161
+        },
+        {
+          "path": "/assets/suite.webp",
+          "type": "image",
+          "bytes": 62128
+        },
+        {
+          "path": "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+          "type": "script",
+          "bytes": 204653,
+          "gzip": 64302
+        },
+        {
+          "path": "/_next/static/chunks/794-d4357088ac95d819.js",
+          "type": "script",
+          "bytes": 244478,
+          "gzip": 68087
+        },
+        {
+          "path": "/assets/dm-sans.woff2",
+          "type": "font",
+          "bytes": 36220
+        },
+        {
+          "path": "/assets/italic.woff2",
+          "type": "font",
+          "bytes": 67528
+        },
+        {
+          "path": "/_next/image?url=%2Fassets%2Fchair.webp&w=762&q=85",
+          "type": "image",
+          "bytes": 95118
+        },
+        {
+          "path": "/icon.svg?1d1aed5cdcf4c704",
+          "type": "other",
+          "bytes": 221
+        },
+        {
+          "path": "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+          "type": "script",
+          "bytes": 52005,
+          "gzip": 19919
+        },
+        {
+          "path": "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+          "type": "script",
+          "bytes": 2866,
+          "gzip": 1368
+        },
+        {
+          "path": "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+          "type": "script",
+          "bytes": 62362,
+          "gzip": 24896
+        },
+        {
+          "path": "/stays?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "bytes": 299
+        },
+        {
+          "path": "/stays?_rsc=Fra2CNsL6TnkNjhc",
+          "type": "fetch",
+          "bytes": 6880
+        },
+        {
+          "path": "/_next/static/chunks/237-3f028872d1d16a3f.js",
+          "type": "script",
+          "bytes": 6827,
+          "gzip": 3009
+        },
+        {
+          "path": "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+          "type": "script",
+          "bytes": 3169,
+          "gzip": 1464
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "trial": 3,
+      "lcp": 116,
+      "shifts": 0.0023415100516278723,
+      "hero": "http://localhost:3000/assets/fjord.webp",
+      "totalBodies": 1233981,
+      "scriptGzipEstimate": 199809,
+      "metrics": {
+        "shifts": 0.0023415100516278723,
+        "longTasks": [],
+        "lcp": 116,
+        "element": "SPAN",
+        "image": "",
+        "hero": "http://localhost:3000/assets/fjord.webp",
+        "resources": [
+          [
+            "/assets/newsreader.woff2",
+            21,
+            14
+          ],
+          [
+            "/_next/static/css/161c519f6e18d02e.css",
+            21,
+            23
+          ],
+          [
+            "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+            21,
+            23
+          ],
+          [
+            "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+            21,
+            36
+          ],
+          [
+            "/_next/static/chunks/794-d4357088ac95d819.js",
+            21,
+            43
+          ],
+          [
+            "/_next/static/chunks/main-app-20449c604db41b35.js",
+            21,
+            29
+          ],
+          [
+            "/_next/static/chunks/256-903d01929cc0af20.js",
+            21,
+            30
+          ],
+          [
+            "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+            21,
+            29
+          ],
+          [
+            "/_next/static/chunks/app/page-872832271ad7c668.js",
+            21,
+            29
+          ],
+          [
+            "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+            21,
+            30
+          ],
+          [
+            "/assets/fjord.webp",
+            22,
+            41
+          ],
+          [
+            "/assets/suite.webp",
+            49,
+            66
+          ],
+          [
+            "/assets/dm-sans.woff2",
+            53,
+            67
+          ],
+          [
+            "/assets/italic.woff2",
+            54,
+            68
+          ],
+          [
+            "/_next/image?url=%2Fassets%2Fchair.webp&w=762&q=85",
+            99,
+            26
+          ],
+          [
+            "/icon.svg?1d1aed5cdcf4c704",
+            200,
+            6
+          ],
+          [
+            "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+            202,
+            8
+          ],
+          [
+            "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+            203,
+            9
+          ],
+          [
+            "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+            203,
+            8
+          ],
+          [
+            "/stays?_rsc=5CB68i4pnAekjehf",
+            213,
+            6
+          ],
+          [
+            "/stays?_rsc=Fra2CNsL6TnkNjhc",
+            247,
+            4
+          ],
+          [
+            "/_next/static/chunks/237-3f028872d1d16a3f.js",
+            256,
+            12
+          ],
+          [
+            "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+            257,
+            9
+          ]
+        ]
+      },
+      "resources": [
+        {
+          "path": "/",
+          "type": "document",
+          "bytes": 32943
+        },
+        {
+          "path": "/_next/static/css/161c519f6e18d02e.css",
+          "type": "stylesheet",
+          "bytes": 19332
+        },
+        {
+          "path": "/assets/newsreader.woff2",
+          "type": "font",
+          "bytes": 61704
+        },
+        {
+          "path": "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+          "type": "script",
+          "bytes": 3493,
+          "gzip": 1818
+        },
+        {
+          "path": "/assets/fjord.webp",
+          "type": "image",
+          "bytes": 235602
+        },
+        {
+          "path": "/_next/static/chunks/main-app-20449c604db41b35.js",
+          "type": "script",
+          "bytes": 513,
+          "gzip": 222
+        },
+        {
+          "path": "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+          "type": "script",
+          "bytes": 6568,
+          "gzip": 3161
+        },
+        {
+          "path": "/_next/static/chunks/app/page-872832271ad7c668.js",
+          "type": "script",
+          "bytes": 6279,
+          "gzip": 2807
+        },
+        {
+          "path": "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+          "type": "script",
+          "bytes": 779,
+          "gzip": 522
+        },
+        {
+          "path": "/_next/static/chunks/256-903d01929cc0af20.js",
+          "type": "script",
+          "bytes": 22014,
+          "gzip": 8234
+        },
+        {
+          "path": "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+          "type": "script",
+          "bytes": 204653,
+          "gzip": 64302
+        },
+        {
+          "path": "/_next/static/chunks/794-d4357088ac95d819.js",
+          "type": "script",
+          "bytes": 244478,
+          "gzip": 68087
+        },
+        {
+          "path": "/assets/suite.webp",
+          "type": "image",
+          "bytes": 62128
+        },
+        {
+          "path": "/assets/dm-sans.woff2",
+          "type": "font",
+          "bytes": 36220
+        },
+        {
+          "path": "/_next/image?url=%2Fassets%2Fchair.webp&w=762&q=85",
+          "type": "image",
+          "bytes": 95118
+        },
+        {
+          "path": "/assets/italic.woff2",
+          "type": "font",
+          "bytes": 67528
+        },
+        {
+          "path": "/icon.svg?1d1aed5cdcf4c704",
+          "type": "other",
+          "bytes": 221
+        },
+        {
+          "path": "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+          "type": "script",
+          "bytes": 2866,
+          "gzip": 1368
+        },
+        {
+          "path": "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+          "type": "script",
+          "bytes": 52005,
+          "gzip": 19919
+        },
+        {
+          "path": "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+          "type": "script",
+          "bytes": 62362,
+          "gzip": 24896
+        },
+        {
+          "path": "/stays?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "bytes": 299
+        },
+        {
+          "path": "/stays?_rsc=Fra2CNsL6TnkNjhc",
+          "type": "fetch",
+          "bytes": 6880
+        },
+        {
+          "path": "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+          "type": "script",
+          "bytes": 3169,
+          "gzip": 1464
+        },
+        {
+          "path": "/_next/static/chunks/237-3f028872d1d16a3f.js",
+          "type": "script",
+          "bytes": 6827,
+          "gzip": 3009
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "trial": 1,
+      "lcp": 204,
+      "shifts": 0,
+      "hero": "http://localhost:3000/assets/fjord-phone.webp",
+      "totalBodies": 1023377,
+      "scriptGzipEstimate": 199809,
+      "metrics": {
+        "shifts": 0,
+        "longTasks": [],
+        "lcp": 204,
+        "element": "SPAN",
+        "image": "",
+        "hero": "http://localhost:3000/assets/fjord-phone.webp",
+        "resources": [
+          [
+            "/assets/newsreader.woff2",
+            13,
+            6
+          ],
+          [
+            "/_next/static/css/161c519f6e18d02e.css",
+            13,
+            9
+          ],
+          [
+            "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+            13,
+            12
+          ],
+          [
+            "/_next/static/chunks/794-d4357088ac95d819.js",
+            13,
+            21
+          ],
+          [
+            "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+            13,
+            22
+          ],
+          [
+            "/_next/static/chunks/app/page-872832271ad7c668.js",
+            13,
+            13
+          ],
+          [
+            "/_next/static/chunks/256-903d01929cc0af20.js",
+            13,
+            13
+          ],
+          [
+            "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+            13,
+            15
+          ],
+          [
+            "/_next/static/chunks/main-app-20449c604db41b35.js",
+            13,
+            15
+          ],
+          [
+            "/assets/fjord-phone.webp",
+            13,
+            19
+          ],
+          [
+            "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+            13,
+            19
+          ],
+          [
+            "/assets/dm-sans.woff2",
+            28,
+            50
+          ],
+          [
+            "/assets/italic.woff2",
+            29,
+            50
+          ],
+          [
+            "/_next/image?url=%2Fassets%2Fchair.webp&w=384&q=85",
+            131,
+            12
+          ],
+          [
+            "/_next/image?url=%2Fassets%2Ffjord.webp&w=384&q=85",
+            131,
+            12
+          ],
+          [
+            "/icon.svg?1d1aed5cdcf4c704",
+            152,
+            8
+          ],
+          [
+            "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+            160,
+            12
+          ],
+          [
+            "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+            160,
+            10
+          ],
+          [
+            "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+            161,
+            11
+          ],
+          [
+            "/stays?_rsc=5CB68i4pnAekjehf",
+            213,
+            5
+          ],
+          [
+            "/stays?_rsc=Fra2CNsL6TnkNjhc",
+            222,
+            5
+          ],
+          [
+            "/_next/static/chunks/237-3f028872d1d16a3f.js",
+            229,
+            12
+          ],
+          [
+            "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+            229,
+            11
+          ]
+        ]
+      },
+      "resources": [
+        {
+          "path": "/",
+          "type": "document",
+          "bytes": 32943
+        },
+        {
+          "path": "/_next/static/css/161c519f6e18d02e.css",
+          "type": "stylesheet",
+          "bytes": 19332
+        },
+        {
+          "path": "/assets/newsreader.woff2",
+          "type": "font",
+          "bytes": 61704
+        },
+        {
+          "path": "/assets/fjord-phone.webp",
+          "type": "image",
+          "bytes": 139282
+        },
+        {
+          "path": "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+          "type": "script",
+          "bytes": 3493,
+          "gzip": 1818
+        },
+        {
+          "path": "/_next/static/chunks/app/page-872832271ad7c668.js",
+          "type": "script",
+          "bytes": 6279,
+          "gzip": 2807
+        },
+        {
+          "path": "/_next/static/chunks/256-903d01929cc0af20.js",
+          "type": "script",
+          "bytes": 22014,
+          "gzip": 8234
+        },
+        {
+          "path": "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+          "type": "script",
+          "bytes": 6568,
+          "gzip": 3161
+        },
+        {
+          "path": "/_next/static/chunks/main-app-20449c604db41b35.js",
+          "type": "script",
+          "bytes": 513,
+          "gzip": 222
+        },
+        {
+          "path": "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+          "type": "script",
+          "bytes": 779,
+          "gzip": 522
+        },
+        {
+          "path": "/_next/static/chunks/794-d4357088ac95d819.js",
+          "type": "script",
+          "bytes": 244478,
+          "gzip": 68087
+        },
+        {
+          "path": "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+          "type": "script",
+          "bytes": 204653,
+          "gzip": 64302
+        },
+        {
+          "path": "/assets/dm-sans.woff2",
+          "type": "font",
+          "bytes": 36220
+        },
+        {
+          "path": "/assets/italic.woff2",
+          "type": "font",
+          "bytes": 67528
+        },
+        {
+          "path": "/_next/image?url=%2Fassets%2Fchair.webp&w=384&q=85",
+          "type": "image",
+          "bytes": 26744
+        },
+        {
+          "path": "/_next/image?url=%2Fassets%2Ffjord.webp&w=384&q=85",
+          "type": "image",
+          "bytes": 16218
+        },
+        {
+          "path": "/icon.svg?1d1aed5cdcf4c704",
+          "type": "other",
+          "bytes": 221
+        },
+        {
+          "path": "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+          "type": "script",
+          "bytes": 2866,
+          "gzip": 1368
+        },
+        {
+          "path": "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+          "type": "script",
+          "bytes": 62362,
+          "gzip": 24896
+        },
+        {
+          "path": "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+          "type": "script",
+          "bytes": 52005,
+          "gzip": 19919
+        },
+        {
+          "path": "/stays?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "bytes": 299
+        },
+        {
+          "path": "/stays?_rsc=Fra2CNsL6TnkNjhc",
+          "type": "fetch",
+          "bytes": 6880
+        },
+        {
+          "path": "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+          "type": "script",
+          "bytes": 3169,
+          "gzip": 1464
+        },
+        {
+          "path": "/_next/static/chunks/237-3f028872d1d16a3f.js",
+          "type": "script",
+          "bytes": 6827,
+          "gzip": 3009
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "trial": 2,
+      "lcp": 144,
+      "shifts": 0,
+      "hero": "http://localhost:3000/assets/fjord-phone.webp",
+      "totalBodies": 1023377,
+      "scriptGzipEstimate": 199809,
+      "metrics": {
+        "shifts": 0,
+        "longTasks": [],
+        "lcp": 144,
+        "element": "SPAN",
+        "image": "",
+        "hero": "http://localhost:3000/assets/fjord-phone.webp",
+        "resources": [
+          [
+            "/assets/newsreader.woff2",
+            11,
+            10
+          ],
+          [
+            "/_next/static/css/161c519f6e18d02e.css",
+            11,
+            12
+          ],
+          [
+            "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+            12,
+            13
+          ],
+          [
+            "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+            12,
+            19
+          ],
+          [
+            "/_next/static/chunks/794-d4357088ac95d819.js",
+            12,
+            21
+          ],
+          [
+            "/assets/fjord-phone.webp",
+            12,
+            16
+          ],
+          [
+            "/_next/static/chunks/main-app-20449c604db41b35.js",
+            12,
+            13
+          ],
+          [
+            "/_next/static/chunks/app/page-872832271ad7c668.js",
+            12,
+            14
+          ],
+          [
+            "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+            12,
+            14
+          ],
+          [
+            "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+            12,
+            14
+          ],
+          [
+            "/_next/static/chunks/256-903d01929cc0af20.js",
+            12,
+            13
+          ],
+          [
+            "/assets/dm-sans.woff2",
+            29,
+            44
+          ],
+          [
+            "/assets/italic.woff2",
+            30,
+            44
+          ],
+          [
+            "/_next/image?url=%2Fassets%2Fchair.webp&w=384&q=85",
+            118,
+            26
+          ],
+          [
+            "/_next/image?url=%2Fassets%2Ffjord.webp&w=384&q=85",
+            118,
+            26
+          ],
+          [
+            "/icon.svg?1d1aed5cdcf4c704",
+            135,
+            9
+          ],
+          [
+            "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+            142,
+            8
+          ],
+          [
+            "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+            142,
+            11
+          ],
+          [
+            "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+            143,
+            7
+          ],
+          [
+            "/stays?_rsc=5CB68i4pnAekjehf",
+            147,
+            6
+          ],
+          [
+            "/stays?_rsc=Fra2CNsL6TnkNjhc",
+            156,
+            5
+          ],
+          [
+            "/_next/static/chunks/237-3f028872d1d16a3f.js",
+            177,
+            5
+          ],
+          [
+            "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+            177,
+            7
+          ]
+        ]
+      },
+      "resources": [
+        {
+          "path": "/",
+          "type": "document",
+          "bytes": 32943
+        },
+        {
+          "path": "/_next/static/css/161c519f6e18d02e.css",
+          "type": "stylesheet",
+          "bytes": 19332
+        },
+        {
+          "path": "/assets/newsreader.woff2",
+          "type": "font",
+          "bytes": 61704
+        },
+        {
+          "path": "/assets/fjord-phone.webp",
+          "type": "image",
+          "bytes": 139282
+        },
+        {
+          "path": "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+          "type": "script",
+          "bytes": 3493,
+          "gzip": 1818
+        },
+        {
+          "path": "/_next/static/chunks/main-app-20449c604db41b35.js",
+          "type": "script",
+          "bytes": 513,
+          "gzip": 222
+        },
+        {
+          "path": "/_next/static/chunks/app/page-872832271ad7c668.js",
+          "type": "script",
+          "bytes": 6279,
+          "gzip": 2807
+        },
+        {
+          "path": "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+          "type": "script",
+          "bytes": 779,
+          "gzip": 522
+        },
+        {
+          "path": "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+          "type": "script",
+          "bytes": 6568,
+          "gzip": 3161
+        },
+        {
+          "path": "/_next/static/chunks/256-903d01929cc0af20.js",
+          "type": "script",
+          "bytes": 22014,
+          "gzip": 8234
+        },
+        {
+          "path": "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+          "type": "script",
+          "bytes": 204653,
+          "gzip": 64302
+        },
+        {
+          "path": "/_next/static/chunks/794-d4357088ac95d819.js",
+          "type": "script",
+          "bytes": 244478,
+          "gzip": 68087
+        },
+        {
+          "path": "/assets/dm-sans.woff2",
+          "type": "font",
+          "bytes": 36220
+        },
+        {
+          "path": "/assets/italic.woff2",
+          "type": "font",
+          "bytes": 67528
+        },
+        {
+          "path": "/_next/image?url=%2Fassets%2Fchair.webp&w=384&q=85",
+          "type": "image",
+          "bytes": 26744
+        },
+        {
+          "path": "/_next/image?url=%2Fassets%2Ffjord.webp&w=384&q=85",
+          "type": "image",
+          "bytes": 16218
+        },
+        {
+          "path": "/icon.svg?1d1aed5cdcf4c704",
+          "type": "other",
+          "bytes": 221
+        },
+        {
+          "path": "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+          "type": "script",
+          "bytes": 2866,
+          "gzip": 1368
+        },
+        {
+          "path": "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+          "type": "script",
+          "bytes": 52005,
+          "gzip": 19919
+        },
+        {
+          "path": "/stays?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "bytes": 299
+        },
+        {
+          "path": "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+          "type": "script",
+          "bytes": 62362,
+          "gzip": 24896
+        },
+        {
+          "path": "/stays?_rsc=Fra2CNsL6TnkNjhc",
+          "type": "fetch",
+          "bytes": 6880
+        },
+        {
+          "path": "/_next/static/chunks/237-3f028872d1d16a3f.js",
+          "type": "script",
+          "bytes": 6827,
+          "gzip": 3009
+        },
+        {
+          "path": "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+          "type": "script",
+          "bytes": 3169,
+          "gzip": 1464
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "trial": 3,
+      "lcp": 152,
+      "shifts": 0,
+      "hero": "http://localhost:3000/assets/fjord-phone.webp",
+      "totalBodies": 1023377,
+      "scriptGzipEstimate": 199809,
+      "metrics": {
+        "shifts": 0,
+        "longTasks": [],
+        "lcp": 152,
+        "element": "SPAN",
+        "image": "",
+        "hero": "http://localhost:3000/assets/fjord-phone.webp",
+        "resources": [
+          [
+            "/assets/newsreader.woff2",
+            14,
+            15
+          ],
+          [
+            "/_next/static/css/161c519f6e18d02e.css",
+            15,
+            15
+          ],
+          [
+            "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+            15,
+            15
+          ],
+          [
+            "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+            15,
+            23
+          ],
+          [
+            "/_next/static/chunks/main-app-20449c604db41b35.js",
+            15,
+            17
+          ],
+          [
+            "/_next/static/chunks/256-903d01929cc0af20.js",
+            15,
+            18
+          ],
+          [
+            "/_next/static/chunks/794-d4357088ac95d819.js",
+            15,
+            25
+          ],
+          [
+            "/_next/static/chunks/app/page-872832271ad7c668.js",
+            15,
+            17
+          ],
+          [
+            "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+            15,
+            22
+          ],
+          [
+            "/assets/fjord-phone.webp",
+            15,
+            21
+          ],
+          [
+            "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+            15,
+            23
+          ],
+          [
+            "/assets/dm-sans.woff2",
+            37,
+            45
+          ],
+          [
+            "/assets/italic.woff2",
+            37,
+            45
+          ],
+          [
+            "/_next/image?url=%2Fassets%2Fchair.webp&w=384&q=85",
+            130,
+            22
+          ],
+          [
+            "/_next/image?url=%2Fassets%2Ffjord.webp&w=384&q=85",
+            130,
+            22
+          ],
+          [
+            "/icon.svg?1d1aed5cdcf4c704",
+            149,
+            7
+          ],
+          [
+            "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+            158,
+            7
+          ],
+          [
+            "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+            159,
+            11
+          ],
+          [
+            "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+            159,
+            10
+          ],
+          [
+            "/stays?_rsc=5CB68i4pnAekjehf",
+            163,
+            7
+          ],
+          [
+            "/stays?_rsc=Fra2CNsL6TnkNjhc",
+            174,
+            5
+          ],
+          [
+            "/_next/static/chunks/237-3f028872d1d16a3f.js",
+            195,
+            7
+          ],
+          [
+            "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+            195,
+            6
+          ]
+        ]
+      },
+      "resources": [
+        {
+          "path": "/",
+          "type": "document",
+          "bytes": 32943
+        },
+        {
+          "path": "/_next/static/css/161c519f6e18d02e.css",
+          "type": "stylesheet",
+          "bytes": 19332
+        },
+        {
+          "path": "/_next/static/chunks/webpack-5f612c0d76ae3a9a.js",
+          "type": "script",
+          "bytes": 3493,
+          "gzip": 1818
+        },
+        {
+          "path": "/assets/fjord-phone.webp",
+          "type": "image",
+          "bytes": 139282
+        },
+        {
+          "path": "/assets/newsreader.woff2",
+          "type": "font",
+          "bytes": 61704
+        },
+        {
+          "path": "/_next/static/chunks/app/page-872832271ad7c668.js",
+          "type": "script",
+          "bytes": 6279,
+          "gzip": 2807
+        },
+        {
+          "path": "/_next/static/chunks/main-app-20449c604db41b35.js",
+          "type": "script",
+          "bytes": 513,
+          "gzip": 222
+        },
+        {
+          "path": "/_next/static/chunks/256-903d01929cc0af20.js",
+          "type": "script",
+          "bytes": 22014,
+          "gzip": 8234
+        },
+        {
+          "path": "/_next/static/chunks/app/layout-1e285529f89d5661.js",
+          "type": "script",
+          "bytes": 6568,
+          "gzip": 3161
+        },
+        {
+          "path": "/_next/static/chunks/app/template-7598e1242df05bc1.js",
+          "type": "script",
+          "bytes": 779,
+          "gzip": 522
+        },
+        {
+          "path": "/_next/static/chunks/4bd1b696-1cc0061d8db089f3.js",
+          "type": "script",
+          "bytes": 204653,
+          "gzip": 64302
+        },
+        {
+          "path": "/_next/static/chunks/794-d4357088ac95d819.js",
+          "type": "script",
+          "bytes": 244478,
+          "gzip": 68087
+        },
+        {
+          "path": "/assets/dm-sans.woff2",
+          "type": "font",
+          "bytes": 36220
+        },
+        {
+          "path": "/assets/italic.woff2",
+          "type": "font",
+          "bytes": 67528
+        },
+        {
+          "path": "/_next/image?url=%2Fassets%2Fchair.webp&w=384&q=85",
+          "type": "image",
+          "bytes": 26744
+        },
+        {
+          "path": "/_next/image?url=%2Fassets%2Ffjord.webp&w=384&q=85",
+          "type": "image",
+          "bytes": 16218
+        },
+        {
+          "path": "/icon.svg?1d1aed5cdcf4c704",
+          "type": "other",
+          "bytes": 221
+        },
+        {
+          "path": "/_next/static/chunks/c15bf2b0.c080c4e45c5fb392.js",
+          "type": "script",
+          "bytes": 52005,
+          "gzip": 19919
+        },
+        {
+          "path": "/_next/static/chunks/57.a7f4b5d59d221bc7.js",
+          "type": "script",
+          "bytes": 2866,
+          "gzip": 1368
+        },
+        {
+          "path": "/stays?_rsc=5CB68i4pnAekjehf",
+          "type": "fetch",
+          "bytes": 299
+        },
+        {
+          "path": "/_next/static/chunks/50.dec1ec5f1a03e018.js",
+          "type": "script",
+          "bytes": 62362,
+          "gzip": 24896
+        },
+        {
+          "path": "/stays?_rsc=Fra2CNsL6TnkNjhc",
+          "type": "fetch",
+          "bytes": 6880
+        },
+        {
+          "path": "/_next/static/chunks/app/stays/page-a925822a9287bca1.js",
+          "type": "script",
+          "bytes": 3169,
+          "gzip": 1464
+        },
+        {
+          "path": "/_next/static/chunks/237-3f028872d1d16a3f.js",
+          "type": "script",
+          "bytes": 6827,
+          "gzip": 3009
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

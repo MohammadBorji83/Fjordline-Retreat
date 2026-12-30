@@ -1,0 +1,698 @@
+{
+  "browser": "159.0.8154.113",
+  "captured": "2026-12-30T21:09:35.212Z",
+  "files": [
+    {
+      "name": "app.js",
+      "sha256": "d9e8541ca15cdb2cfac17f256c74609a768acc44e63bc43ff08547f6820f4437"
+    },
+    {
+      "name": "book.html",
+      "sha256": "abdb12b2d325f7f518b498ed090abdcd382d6bd64efd5307af4470d24fafe3ef"
+    },
+    {
+      "name": "dining.html",
+      "sha256": "5add5dea52e52a66be53da0cccb9dc23d8a45c79f2cd0e67632143c15a832cbb"
+    },
+    {
+      "name": "experiences.html",
+      "sha256": "4c342b915a33cad54646dd664044830e6392ac7f2858b23248d09a5a96301184"
+    },
+    {
+      "name": "gallery.html",
+      "sha256": "ce3bf8a75b0764c72ff456edba54cbd9af1d80c034f42fe08c8a23612480746b"
+    },
+    {
+      "name": "index.html",
+      "sha256": "43de1a8e2c4f38fadf21b3203bdc4658a40b32ddde3e6787c52a4ef28729fa56"
+    },
+    {
+      "name": "journal.html",
+      "sha256": "0ab264c026b8a4de99dc1789b8dec30976f3848a7f20ff3d855dcd6e7486af11"
+    },
+    {
+      "name": "mark.svg",
+      "sha256": "0d2c32c431077ea99e3648beae6dff5c9eccc2a6685ea80a1b0fded091e011f9"
+    },
+    {
+      "name": "robots.txt",
+      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+    },
+    {
+      "name": "sitemap.xml",
+      "sha256": "68ab08991efaca902bcb8a6518106d8b29964c5651f39abbb7eb7c9713ca2770"
+    },
+    {
+      "name": "stays.html",
+      "sha256": "1954ca4fdd77cae8529e3f585b672f111a149de260e2d7ed2eed6ae1ea81a394"
+    },
+    {
+      "name": "stays.js",
+      "sha256": "be796e71ae35f5ae0431994b07a813c5634c24b52e426fb783022677b51edb63"
+    },
+    {
+      "name": "style.css",
+      "sha256": "7e34c9e61007be07a947afe2229f53661909ada869599452cffb1b57a94a6945"
+    },
+    {
+      "name": "assets/aurora-sm.webp",
+      "sha256": "7bf44a0c702f0c1a1534c4eb1b7e3311dce7e0362219b089d941a12da7da9fbe"
+    },
+    {
+      "name": "assets/aurora.webp",
+      "sha256": "a9b6c58b08eceab6328eacfe868efbd9c5907ea708ba29cb93799bc122092486"
+    },
+    {
+      "name": "assets/berries-sm.webp",
+      "sha256": "4ee45e03299137b50cfa7a48c98654c775384657bd4dfd614e60bf36f9e51da9"
+    },
+    {
+      "name": "assets/berries.webp",
+      "sha256": "7ad0103a9f843cfa47b0dcf5026befa3d7b93a583a08654afd21ef8c6d4acdd7"
+    },
+    {
+      "name": "assets/chair-sm.webp",
+      "sha256": "41b136f3b34c64a4ded19a7cb94f55b151c91bb3a53c11bc04550d1d3e4a04d4"
+    },
+    {
+      "name": "assets/chair.webp",
+      "sha256": "8079290e5b3086e5862ad8446b16f105bea24751b31d232aa09faf630414ff12"
+    },
+    {
+      "name": "assets/dm-sans-LICENSE.txt",
+      "sha256": "2af94f4fb533be8fa23282eb33e08ca311ddf47c2f32777e2040b282deeec65c"
+    },
+    {
+      "name": "assets/dm-sans.woff2",
+      "sha256": "1bb6b63b6ed0c19c6409557d6c926b6f391f8b17a0d1fcf26e8635d69433f876"
+    },
+    {
+      "name": "assets/dock-sm.webp",
+      "sha256": "9067d01428a3cff8af5e13a367f68504fe4d84169a1f9ad504bcdbad4d351226"
+    },
+    {
+      "name": "assets/dock.webp",
+      "sha256": "07bd5c1f36a2890eaa9b8c633ff12d0430b2d7b797ee956892ee0890bf17e2ba"
+    },
+    {
+      "name": "assets/fish-sm.webp",
+      "sha256": "1eb938516cbcabbd55f2f3b33864d481188784ef1d5a6c01926faf59ea99abc8"
+    },
+    {
+      "name": "assets/fish.webp",
+      "sha256": "692a161bf80820c1ebcb5d27f55fa08b7839514e24ecddfbfc83dc67fc8507d0"
+    },
+    {
+      "name": "assets/fjord-mid.webp",
+      "sha256": "709e99e7f072e3159ea9c22f1d5d24503736c505d5dbb89f727966c5be1b1864"
+    },
+    {
+      "name": "assets/fjord-phone.webp",
+      "sha256": "fa625a62deba9ed45d06a535bebd452466fcb8bc8ebc0e6685c9085d8698d3fc"
+    },
+    {
+      "name": "assets/fjord-sm.webp",
+      "sha256": "fa90ef697dc2b0aaf627e6603118ae0b9ee5a9b229c87fa875f390fc15b17f6d"
+    },
+    {
+      "name": "assets/fjord.webp",
+      "sha256": "250faad131449883be728bab336b3655839175924e000eb4dc3185a6df48733c"
+    },
+    {
+      "name": "assets/forest-sm.webp",
+      "sha256": "3860e565c20da89a3131714bd550010bac717da0b2265e1daf517dbc14c690c3"
+    },
+    {
+      "name": "assets/forest.webp",
+      "sha256": "8ee1971cf8c110e36ed0260714892bbbb188c5ab8cfa268e1a91422518a9de3a"
+    },
+    {
+      "name": "assets/hike-sm.webp",
+      "sha256": "018392365acb69684a1307e9ee2429df54f77a78d7c3c0da877020169e61b3c0"
+    },
+    {
+      "name": "assets/hike.webp",
+      "sha256": "6621c3385f314a3109382ab6fabde95e1338dfd0902a98cf7bc36a780ccd3a9d"
+    },
+    {
+      "name": "assets/italic.woff2",
+      "sha256": "54195c9aabdb9df6d5a8ab052290cefc4bb5374982399ef0eebeaa0d67396f80"
+    },
+    {
+      "name": "assets/kayak-sm.webp",
+      "sha256": "800fe24b88c54a3dd7f3d3bc390f4aa7fce977e6233e12db7856707e8dfd2b96"
+    },
+    {
+      "name": "assets/kayak.webp",
+      "sha256": "716d497b2656485cebb0e5684c9408a78bb8097ac906fa115ad901012f84da42"
+    },
+    {
+      "name": "assets/newsreader-LICENSE.txt",
+      "sha256": "806bdd7d159dc2965b41a80078851b8a549b97103f0b64519849aa662b371297"
+    },
+    {
+      "name": "assets/newsreader.woff2",
+      "sha256": "d04b5b6a934494e5edf6cc6a4fcf32bb2bdd62d7fe9d0c798e09c0184fcb8f29"
+    },
+    {
+      "name": "assets/sauna-sm.webp",
+      "sha256": "f991b52dd7b45b213d69e9b126494f2cca29922501149ee000683af92eae2cc7"
+    },
+    {
+      "name": "assets/sauna.webp",
+      "sha256": "a4913429f1356e767f5f9b99057f7417a0648852767391bafc169619032f527b"
+    },
+    {
+      "name": "assets/share.jpg",
+      "sha256": "28a190ab50c3cd4f40eac4012a70e9fe9a93c7d70b91acb07d1edf63451e3a92"
+    },
+    {
+      "name": "assets/suite-sm.webp",
+      "sha256": "d44a730d58e1ff3c0c842ecbc79402211d2e81efd7e770e3ecd2cd7fd2723a94"
+    },
+    {
+      "name": "assets/suite.webp",
+      "sha256": "c849c20f004aabdd7aca0966ce131944e5c963a8247571454f905820c6487ce6"
+    },
+    {
+      "name": "assets/summit-sm.webp",
+      "sha256": "b0d6105856a783ecd84718f414b09f551f1cdb35fdd6c76c74c79552fadcde06"
+    },
+    {
+      "name": "assets/summit.webp",
+      "sha256": "bcef3bf40e5ef79a0af7cb3d5d8c5adde7b2e894aa1ba3e5e3e517a8b668a723"
+    },
+    {
+      "name": "assets/table-sm.webp",
+      "sha256": "5f5bc26441fc21e5a88c2306eb1bbfb79f0b2e6062c14fe189d7fb6dc51a1baa"
+    },
+    {
+      "name": "assets/table.webp",
+      "sha256": "3a07a114aced9bd17cdb87cb5fda47e02f0dda31e4e4cd6a9df5db0f9b2bc532"
+    }
+  ],
+  "pages": {
+    "book.html": {
+      "target": "/book",
+      "title": "Plan your stay | Fjordline",
+      "headings": [
+        "Book your stay.",
+        "Choose dates"
+      ],
+      "ids": [
+        "top",
+        "menu",
+        "drawer",
+        "main",
+        "progress",
+        "booking",
+        "error"
+      ],
+      "links": [
+        "#main",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "index.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "#top"
+      ],
+      "controls": [
+        "Open menu",
+        "Close",
+        "arrival",
+        "departure",
+        "Choose guests →"
+      ],
+      "assets": [
+        "assets/forest.webp"
+      ]
+    },
+    "dining.html": {
+      "target": "/dining",
+      "title": "Dining and wellness | Fjordline",
+      "headings": [
+        "Dining & wellness.",
+        "Morning at the lodge",
+        "Steam & stone",
+        "From the fjord",
+        "Plant-based menu",
+        "Find your quiet."
+      ],
+      "ids": [
+        "top",
+        "menu",
+        "drawer",
+        "main"
+      ],
+      "links": [
+        "#main",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "journal.html#berries",
+        "experiences.html#sauna",
+        "book.html",
+        "index.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "#top"
+      ],
+      "controls": [
+        "Open menu",
+        "Close"
+      ],
+      "assets": [
+        "assets/table.webp",
+        "assets/sauna.webp",
+        "assets/fish.webp"
+      ]
+    },
+    "experiences.html": {
+      "target": "/experiences",
+      "title": "Seasonal experiences | Fjordline",
+      "headings": [
+        "Outside hours.",
+        "Aurora watch",
+        "Access & conditions",
+        "Fjord kayaking",
+        "Access & conditions",
+        "The ridge walk",
+        "Access & conditions",
+        "Waterside sauna",
+        "Access & conditions",
+        "Find your quiet."
+      ],
+      "ids": [
+        "top",
+        "menu",
+        "drawer",
+        "main",
+        "aurora",
+        "kayak",
+        "hike",
+        "sauna"
+      ],
+      "links": [
+        "#main",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "book.html",
+        "index.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "#top"
+      ],
+      "controls": [
+        "Open menu",
+        "Close",
+        "All",
+        "Spring",
+        "Summer",
+        "Autumn",
+        "Winter"
+      ],
+      "assets": [
+        "assets/aurora.webp",
+        "assets/kayak.webp",
+        "assets/hike.webp",
+        "assets/sauna.webp"
+      ]
+    },
+    "gallery.html": {
+      "target": "/gallery",
+      "title": "Gallery and contact | Fjordline",
+      "headings": [
+        "The gallery.",
+        "Before you visit",
+        "Can I reserve a stay?",
+        "What does a sample rate include?",
+        "Which stay has step-free access?",
+        "Write to us"
+      ],
+      "ids": [
+        "top",
+        "menu",
+        "drawer",
+        "main",
+        "viewer",
+        "contact",
+        "message"
+      ],
+      "links": [
+        "#main",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "#contact",
+        "index.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "#top"
+      ],
+      "controls": [
+        "Open menu",
+        "Close",
+        "All",
+        "Landscape",
+        "Stays",
+        "Outdoors",
+        "Rituals",
+        "The waterline",
+        "Fjord Suite",
+        "Forest Cabin",
+        "Summit House",
+        "Beside the fire",
+        "Winter light",
+        "On the water",
+        "The high path",
+        "The sauna",
+        "The long evening",
+        "From the cold sea",
+        "First light",
+        "Late summer",
+        "Close",
+        "Previous image",
+        "Next image",
+        "",
+        "",
+        "Preview message"
+      ],
+      "assets": [
+        "assets/fjord.webp",
+        "assets/suite.webp",
+        "assets/forest.webp",
+        "assets/summit.webp",
+        "assets/chair.webp",
+        "assets/aurora.webp",
+        "assets/kayak.webp",
+        "assets/hike.webp",
+        "assets/sauna.webp",
+        "assets/table.webp",
+        "assets/fish.webp",
+        "assets/dock.webp",
+        "assets/berries.webp"
+      ]
+    },
+    "index.html": {
+      "target": "/",
+      "title": "Fjordline — A Nordic Wilderness Retreat",
+      "headings": [
+        "Somewhere beyond\nthe everyday.",
+        "From the fjord\nto the fireside.",
+        "Where to stay.",
+        "Fjord Suite",
+        "Forest Cabin",
+        "Summit House",
+        "Follow the water.",
+        "At the long table.",
+        "Find your quiet."
+      ],
+      "ids": [
+        "top",
+        "menu",
+        "drawer",
+        "main",
+        "retreat"
+      ],
+      "links": [
+        "#main",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "stays.html",
+        "#retreat",
+        "journal.html",
+        "stays.html",
+        "stays.html#suite",
+        "stays.html#forest",
+        "stays.html#summit",
+        "experiences.html",
+        "dining.html",
+        "book.html",
+        "index.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "#top"
+      ],
+      "controls": [
+        "Open menu",
+        "Close",
+        "Previous image",
+        "Next image"
+      ],
+      "assets": [
+        "assets/fjord.webp",
+        "assets/chair.webp",
+        "assets/fjord.webp",
+        "assets/forest.webp",
+        "assets/summit.webp",
+        "assets/kayak.webp",
+        "assets/table.webp"
+      ]
+    },
+    "journal.html": {
+      "target": "/journal",
+      "title": "Journal and retreat story | Fjordline",
+      "headings": [
+        "Field notes.",
+        "A window at sitting height",
+        "The sound of a tide turning",
+        "A spoonful of August",
+        "Find your quiet."
+      ],
+      "ids": [
+        "top",
+        "menu",
+        "drawer",
+        "main",
+        "chair",
+        "dock",
+        "berries"
+      ],
+      "links": [
+        "#main",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "#chair",
+        "#dock",
+        "#berries",
+        "book.html",
+        "index.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "#top"
+      ],
+      "controls": [
+        "Open menu",
+        "Close"
+      ],
+      "assets": [
+        "assets/chair.webp",
+        "assets/dock.webp",
+        "assets/berries.webp"
+      ]
+    },
+    "stays.html": {
+      "target": "/stays",
+      "title": "Cabins and suites | Fjordline",
+      "headings": [
+        "The stays.",
+        "Fjord Suite",
+        "Layout & access",
+        "Forest Cabin",
+        "Layout & access",
+        "Summit House",
+        "Layout & access"
+      ],
+      "ids": [
+        "top",
+        "menu",
+        "drawer",
+        "main",
+        "capacity",
+        "feature",
+        "reset",
+        "suite",
+        "forest",
+        "summit",
+        "viewer"
+      ],
+      "links": [
+        "#main",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "book.html?stay=suite&guests=2",
+        "book.html?stay=forest&guests=2",
+        "book.html?stay=summit&guests=2",
+        "index.html",
+        "index.html",
+        "stays.html",
+        "experiences.html",
+        "dining.html",
+        "journal.html",
+        "gallery.html",
+        "book.html",
+        "gallery.html#contact",
+        "#top"
+      ],
+      "controls": [
+        "Open menu",
+        "Close",
+        "Any group size\n1 guest\n2 guests\n3 guests\n4 guests\n5 guests\n6 guests",
+        "All amenities\nWater view\nStep-free entry\nSoaking tub\nWood stove\nKitchenette\nPrivate deck\nPrivate sauna",
+        "Reset",
+        "Fjord Suite",
+        "The waterline",
+        "First light",
+        "Forest Cabin",
+        "Beside the fire",
+        "The high path",
+        "Summit House",
+        "The sauna",
+        "Winter light",
+        "Close",
+        "Previous image",
+        "Next image"
+      ],
+      "assets": [
+        "assets/suite.webp",
+        "assets/suite.webp",
+        "assets/fjord.webp",
+        "assets/dock.webp",
+        "assets/forest.webp",
+        "assets/forest.webp",
+        "assets/chair.webp",
+        "assets/hike.webp",
+        "assets/summit.webp",
+        "assets/summit.webp",
+        "assets/sauna.webp",
+        "assets/aurora.webp"
+      ]
+    }
+  }
+}

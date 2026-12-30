@@ -1,0 +1,332 @@
+{
+  "time": "2026-12-30T21:20:19.103Z",
+  "version": "159.0.8154.113",
+  "samples": [
+    {
+      "y": 0,
+      "top": 0,
+      "position": "sticky",
+      "opacity": 0,
+      "water": "none",
+      "landscape": "none",
+      "width": 1440
+    },
+    {
+      "y": 320,
+      "top": 0,
+      "position": "sticky",
+      "opacity": 0.5616,
+      "water": "matrix(1.0153, 0, 0, 1.0153, 0, -12.1383)",
+      "landscape": "matrix(1.046, 0, 0, 1.046, 0, 11.0349)",
+      "width": 1440
+    },
+    {
+      "y": 522,
+      "top": 0,
+      "position": "sticky",
+      "opacity": 1,
+      "water": "matrix(1.025, 0, 0, 1.025, 0, -19.8)",
+      "landscape": "matrix(1.075, 0, 0, 1.075, 0, 18)",
+      "width": 1440
+    },
+    {
+      "y": 2350,
+      "top": -1828,
+      "position": "sticky",
+      "opacity": 1,
+      "water": "matrix(1.025, 0, 0, 1.025, 0, -19.8)",
+      "landscape": "matrix(1.075, 0, 0, 1.075, 0, 18)",
+      "width": 1440
+    },
+    {
+      "y": 320,
+      "top": 0,
+      "position": "sticky",
+      "opacity": 0.5616,
+      "water": "matrix(1.0153, 0, 0, 1.0153, 0, -12.1383)",
+      "landscape": "matrix(1.046, 0, 0, 1.046, 0, 11.0349)",
+      "width": 1440
+    },
+    {
+      "y": 0,
+      "top": 0,
+      "position": "sticky",
+      "opacity": 0,
+      "water": "matrix(1, 0, 0, 1, 0, 0)",
+      "landscape": "matrix(1, 0, 0, 1, 0, 0)",
+      "width": 1440
+    },
+    {
+      "y": 300,
+      "top": -300,
+      "position": "relative",
+      "opacity": 0,
+      "water": "none",
+      "landscape": "none",
+      "width": 1440
+    },
+    {
+      "y": 270,
+      "top": -270,
+      "position": "relative",
+      "opacity": 0,
+      "water": "none",
+      "landscape": "matrix(1.0112, 0, 0, 1.0112, 0, 16.1997)",
+      "width": 390
+    },
+    {
+      "y": 0,
+      "top": 0,
+      "position": "sticky",
+      "opacity": 0,
+      "water": "matrix(1, 0, 0, 1, 0, 0)",
+      "landscape": "matrix(1, 0, 0, 1, 0, 0)",
+      "width": 1440
+    }
+  ],
+  "transitions": [
+    {
+      "route": "/experiences",
+      "previousDetached": true,
+      "oldAnimationStyles": [],
+      "frameEffects": 4,
+      "width": 1440
+    },
+    {
+      "route": "/gallery",
+      "previousDetached": true,
+      "oldAnimationStyles": [],
+      "frameEffects": 13,
+      "width": 1440
+    },
+    {
+      "route": "/stays",
+      "previousDetached": true,
+      "oldAnimationStyles": [],
+      "frameEffects": 3,
+      "width": 1440
+    },
+    {
+      "route": "/dining",
+      "previousDetached": true,
+      "oldAnimationStyles": [],
+      "frameEffects": 3,
+      "width": 1440
+    },
+    {
+      "route": "/journal",
+      "previousDetached": true,
+      "oldAnimationStyles": [],
+      "frameEffects": 3,
+      "width": 1440
+    },
+    {
+      "route": "/book",
+      "previousDetached": true,
+      "oldAnimationStyles": [],
+      "frameEffects": 0,
+      "width": 1440
+    },
+    {
+      "route": "/",
+      "previousDetached": true,
+      "oldAnimationStyles": [],
+      "frameEffects": 3,
+      "width": 1440,
+      "motion": "1"
+    },
+    {
+      "route": "/stays",
+      "previousDetached": true,
+      "oldAnimationStyles": [],
+      "frameEffects": 3,
+      "width": 1440
+    },
+    {
+      "route": "/",
+      "previousDetached": true,
+      "oldAnimationStyles": [],
+      "frameEffects": 3,
+      "width": 1440,
+      "motion": "1"
+    }
+  ],
+  "events": [
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 5,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 4,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 5,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:released",
+      "detail": {
+        "owned": 0,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 4,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 2,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 4,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:released",
+      "detail": {
+        "owned": 0,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 13,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 4,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 13,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:released",
+      "detail": {
+        "owned": 0,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 3,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:released",
+      "detail": {
+        "owned": 0,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 3,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:released",
+      "detail": {
+        "owned": 0,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 3,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:released",
+      "detail": {
+        "owned": 0,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 0,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:released",
+      "detail": {
+        "owned": 0,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 5,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:released",
+      "detail": {
+        "owned": 0,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 3,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:released",
+      "detail": {
+        "owned": 0,
+        "detached": 0
+      }
+    },
+    {
+      "name": "fjordline:ready",
+      "detail": {
+        "owned": 5,
+        "detached": 0
+      }
+    }
+  ],
+  "errors": []
+}
