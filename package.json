@@ -1,0 +1,32 @@
+{
+  "name": "fjordline-next",
+  "private": true,
+  "version": "2.0.0",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node qa/test.mjs",
+    "verify": "npm run build && npm run typecheck && npm test && node qa/motion.mjs && node qa/screens.mjs && node qa/performance.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "^5.9.3",
+    "playwright-core": "^1.55.0",
+    "axe-core": "^4.10.0",
+    "sharp": "^0.35.0",
+    "prettier": "^3.6.0"
+  }
+}
