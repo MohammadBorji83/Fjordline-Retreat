@@ -32,7 +32,7 @@ This project is a portfolio concept, not a real hospitality business.
 
 ## V3 homepage update
 
-A new architectural aperture follows the cabin outline and unfolds into the fireside interior as visitors scroll. The updated editorial composition, arrival choreography and responsive image reveals preserve all seven routes, booking simulation and existing assets. [See the V3 motion review and before/after evidence](AVA-V3-MOTION-REPORT.md).
+A new architectural aperture follows the cabin outline and unfolds into the fireside interior as visitors scroll. The updated editorial composition, arrival choreography and responsive image reveals preserve all seven routes, booking simulation and existing assets.
 
 ## Visual preview
 
@@ -108,7 +108,6 @@ The verification scripts use an installed Chromium browser. Set `CHROME` to its 
 
 ## Documentation
 
-- [Design methodology and Ava skill report](AVA-SKILL-REPORT.md)
 - [Production verification and limitations](TEST-REPORT.md)
 - [Migration from the original HTML experience](MIGRATION.md)
 - [Detailed development and booking guide](DEVELOPMENT.md)

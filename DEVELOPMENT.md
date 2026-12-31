@@ -28,7 +28,7 @@ A running Next server is required for the App Router, image optimizer and reques
 - `components/motionEngine.ts` uses GSAP matchMedia and ScrollTrigger. A short sticky viewport on wide displays links the outdoor scene to the room. Standard scrolling drives the transition in both directions. The loader skips the motion bundle on initial reduced-motion visits. The preference can change during a visit.
 - The hero uses the existing wide and phone crops through a native picture element with high fetch priority. Cards, gallery images, booking and thumbnails use next/image with responsive widths. Original files and both font licenses are in `public/assets`. The original logo mark is retained as `app/icon.svg`.
 - `app/globals.css` holds palette roles, scale, responsive grid, transitions and fallbacks. The serif is Newsreader. Controls and body copy use DM Sans. Both are served locally.
-- See `MIGRATION.md`, `AVA-SKILL-REPORT.md` and `TEST-REPORT.md` for scope, reasoning and observed behavior.
+- See `MIGRATION.md` and `TEST-REPORT.md` for scope, reasoning and observed behavior.
 
 ## Booking example
 
