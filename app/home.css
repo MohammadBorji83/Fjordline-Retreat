@@ -1,0 +1,537 @@
+/* This stylesheet can remain loaded across App Router transitions. */
+.fjordHome {
+  --brass: #edc69a;
+  --ivory: #ffedd5;
+  --glide: cubic-bezier(0.22, 0.74, 0.28, 1);
+}
+.fjordHome .hero {
+  padding-block: 8.5rem 7rem;
+  color: var(--paper);
+}
+.fjordHome .landscape {
+  container-type: size;
+}
+.fjordHome .exposure,
+.fjordHome .firstLight {
+  position: absolute;
+  inset: 0;
+}
+.fjordHome .firstLight {
+  opacity: 0;
+  top: 66.7%;
+  bottom: auto;
+  height: 1px;
+  background: var(--brass);
+  transform-origin: 78% 50%;
+}
+.fjordHome .journey[data-still] {
+  height: auto;
+}
+.fjordHome .journey[data-still] .hero {
+  position: relative;
+}
+.fjordHome .threshold:not([data-ready]) {
+  visibility: hidden;
+}
+.fjordHome .slide img {
+  font-size: 0;
+}
+@media (min-width: 641px) and (max-width: 899px) {
+  .fjordHome .slide[data-id="fjord"] img {
+    object-position: 77% center;
+  }
+  .fjordHome .hero .discover {
+    text-shadow: 0 1px 5px #061719;
+  }
+}
+
+.fjordHome .heroCopy {
+  padding: 0;
+}
+.fjordHome .heroCopy .label {
+  gap: 1.15rem;
+  letter-spacing: 0.24em;
+  margin-bottom: clamp(1.7rem, 3.8vh, 3rem);
+}
+.fjordHome .heroCopy .label:before {
+  content: none;
+}
+.fjordHome .waterline {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  width: clamp(44px, 4.7vw, 80px);
+}
+.fjordHome .waterline i {
+  height: 1px;
+  width: 100%;
+  background: var(--brass);
+}
+.fjordHome .waterline i:nth-child(2) {
+  width: 66%;
+}
+.fjordHome .waterline i:last-child {
+  width: 29%;
+}
+.fjordHome .hero h1 {
+  font-size: clamp(4.5rem, min(9.1vw, 14.4svh), 12rem);
+  word-spacing: 0.065em;
+  letter-spacing: -0.055em;
+  line-height: 0.91;
+  font-weight: 310;
+}
+.fjordHome .verse {
+  clip-path: inset(-0.12em -0.16em -0.32em -0.08em);
+}
+.fjordHome .verse:last-child {
+  color: var(--ivory);
+  font-size: 1.1em;
+  padding-inline-start: 0.64em;
+}
+.fjordHome .verse em {
+  font-weight: 300;
+}
+.fjordHome .hero .actions {
+  margin-top: clamp(2.4rem, 5.6svh, 4rem);
+}
+.fjordHome .hero .button {
+  gap: 2.5rem;
+}
+.fjordHome .discover {
+  min-height: 44px;
+}
+.fjordHome .heroFoot {
+  inset-inline: 4.15%;
+  gap: 2vw;
+  bottom: 4.3%;
+}
+.fjordHome .rail {
+  height: 1px;
+  background: #fff5;
+  flex: 1;
+}
+.fjordHome .viewName {
+  font: italic 350 1.4rem/1 var(--serif);
+  margin-inline-end: 1.1rem;
+}
+.fjordHome .count {
+  font-size: 1rem;
+}
+.fjordHome .slides i {
+  width: clamp(54px, 5vw, 90px);
+}
+.fjordHome .slides i:after {
+  background: var(--brass);
+}
+.fjordHome .place svg {
+  color: var(--brass);
+}
+.fjordHome .hero:after {
+  background:
+    linear-gradient(
+      180deg,
+      #071819a8,
+      transparent 28%,
+      transparent 68%,
+      #031612ad
+    ),
+    linear-gradient(90deg, #02171883, #0518194a 42%, transparent 70%);
+}
+.fjordHome .threshold {
+  display: none;
+  pointer-events: none;
+}
+.fjordHome .iris {
+  position: absolute;
+  inset: 0;
+}
+.fjordHome .viewName {
+  display: grid;
+}
+.fjordHome .viewName span {
+  grid-area: 1/1;
+  text-align: end;
+}
+.fjordHome .insideName {
+  opacity: 0;
+}
+.fjordHome
+  .hero:not(:has(.slide[data-id="fjord"].active ~ .threshold[data-ready]))
+  .outsideName {
+  opacity: 1 !important;
+}
+.fjordHome
+  .hero:not(:has(.slide[data-id="fjord"].active ~ .threshold[data-ready]))
+  .insideName {
+  visibility: hidden;
+}
+.fjordHome .inside {
+  width: 100cqw;
+  height: 100cqh;
+  inset: calc(50% - 50cqh) auto auto calc(68% - 68cqw);
+  background: none;
+  mask: none;
+}
+.fjordHome .roof {
+  stroke: var(--brass);
+  stroke-width: 1.3;
+  opacity: 0;
+}
+@media (min-width: 900px) and (min-height: 690px) and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  /* Same cover box and focal point as the source photograph at every aspect ratio. */
+  .fjordHome .threshold {
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 68%;
+    width: max(100%, 177.683cqh);
+    aspect-ratio: 1672/941;
+    transform: translate(-68%, -50%);
+  }
+  .fjordHome .threshold svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .fjordHome .hero:has(.slide:not(:first-child).active) .threshold {
+    display: none;
+  }
+}
+.fjordHome :is(.story, .supper) {
+  display: grid;
+  grid-template-columns: 1.23fr 1fr;
+  gap: 9%;
+  align-items: center;
+  margin-block: var(--chapter);
+}
+.fjordHome .plates {
+  position: relative;
+  padding-inline: 0 15%;
+  padding-bottom: 10%;
+}
+.fjordHome .plates .frame:first-child {
+  aspect-ratio: 0.99;
+}
+.fjordHome .story .plates img {
+  object-position: 86% center;
+}
+.fjordHome .plates .frame:last-child {
+  position: absolute;
+  width: 44%;
+  inset: auto 0 0 auto;
+  aspect-ratio: 1.14;
+  border: clamp(6px, 0.72vw, 12px) solid var(--paper);
+  border-block-end: 0;
+  border-inline-end: 0;
+}
+.fjordHome .prose .label,
+.fjordHome .collection .label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.fjordHome :is(.prose, .collection) .label:before {
+  content: "";
+  width: 3rem;
+  height: 1px;
+  background: currentColor;
+}
+.fjordHome .prose p {
+  font-size: clamp(1rem, 1.22vw, 1.2rem);
+  max-width: 42ch;
+  margin-block: 1.45rem;
+}
+.fjordHome h2 {
+  font-size: clamp(3rem, 5.35vw, 6.6rem);
+}
+.fjordHome .prose h2 em {
+  color: var(--accent);
+}
+.fjordHome .trio {
+  align-items: start;
+  gap: 2.75vw;
+}
+.fjordHome .trio a:first-child img {
+  object-position: 60% center;
+}
+.fjordHome .trio .frame {
+  aspect-ratio: 0.86;
+}
+.fjordHome .trio a:nth-child(2) {
+  margin-block-start: 4.6vw;
+}
+.fjordHome .trio a:nth-child(2) .frame {
+  aspect-ratio: 0.77;
+}
+.fjordHome .trio a:last-child {
+  margin-block-start: 1.6vw;
+}
+.fjordHome .trio a:last-child img {
+  object-position: 55% center;
+}
+.fjordHome .trio a {
+  display: block;
+}
+.fjordHome .trio h3 {
+  border-top: 1px solid #fff4;
+  padding-top: 1.2rem;
+  margin-top: 1.35rem;
+}
+.fjordHome .trio .icon {
+  color: var(--brass);
+}
+.fjordHome .tide {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(6rem, 10vw, 12rem);
+}
+.fjordHome .tide .frame {
+  position: absolute;
+  inset: -6% 0;
+  aspect-ratio: auto;
+  z-index: -2;
+  background: var(--ink);
+}
+.fjordHome .tide:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, #041e20df, #0823248a 37%, transparent 66%);
+}
+.fjordHome .tide .prose {
+  max-width: 40%;
+}
+.fjordHome .tide :is(.label, h2 em) {
+  color: var(--brass);
+}
+.fjordHome .tide p {
+  color: var(--paper);
+}
+.fjordHome .tide h2 em {
+  display: block;
+}
+.fjordHome .supper {
+  grid-template-columns: 0.94fr 1.29fr;
+  gap: 6%;
+}
+.fjordHome .supper .plates {
+  grid-area: 1/2;
+  padding-inline: 11% 0;
+}
+.fjordHome .supper .frame:first-child {
+  aspect-ratio: 1.18;
+}
+.fjordHome .supper .frame:last-child {
+  inset: auto auto 0 0;
+  width: 36%;
+  aspect-ratio: 0.9;
+  border-inline: 0 solid var(--paper);
+  border-inline-end-width: clamp(6px, 0.72vw, 12px);
+}
+.fjordHome .supper em {
+  display: block;
+}
+.fjordHome :is(a, button):focus-visible,
+body:has(.fjordHome) .bar :focus-visible {
+  outline-offset: 5px;
+}
+.fjordHome .hero .button:is(:hover, :focus-visible) {
+  background: var(--ivory);
+}
+.fjordHome .round:focus-visible {
+  background: var(--paper);
+  color: var(--ink);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fjordHome :is(.button, .line, .round, .discover, .trio a),
+  body:has(.fjordHome) .bar :is(a, button) {
+    transition:
+      color 160ms,
+      background-color 180ms,
+      scale 130ms var(--glide);
+  }
+  .fjordHome :is(.button, .line, .round, .discover, .trio a):active,
+  body:has(.fjordHome) .bar :is(a, button):active {
+    scale: 0.975;
+    transform: none;
+  }
+  .fjordHome :is(.button, .line):focus-visible svg,
+  .fjordHome .round.next:is(:hover, :focus-visible) svg {
+    transform: translateX(4px);
+  }
+  .fjordHome .round.prev:is(:hover, :focus-visible) svg {
+    transform: translateX(-4px) rotate(180deg);
+  }
+  .fjordHome .trio a:is(:hover, :focus-visible) svg,
+  body:has(.fjordHome) .bar .reserve:is(:hover, :focus-visible) svg {
+    transform: translate(3px, -3px);
+  }
+  .fjordHome .discover:focus-visible svg {
+    transform: translateY(4px);
+  }
+  .fjordHome .trio img {
+    transition: transform 600ms var(--glide);
+  }
+  .fjordHome .trio a:is(:hover, :focus-visible) img {
+    transform: scale(1.055);
+  }
+}
+@media (max-width: 899px) {
+  .fjordHome .hero h1 {
+    font-size: 10vw;
+  }
+  .fjordHome .heroCopy .label {
+    font-size: 0.62rem;
+    gap: 0.8rem;
+  }
+  .fjordHome .heroFoot {
+    inset-inline: var(--gutter);
+  }
+  .fjordHome .viewName {
+    display: none;
+  }
+  .fjordHome .hero .button {
+    gap: 1rem;
+  }
+  .fjordHome .hero {
+    padding-block: 8rem;
+  }
+  .fjordHome .hero .actions {
+    gap: 1.2rem;
+  }
+}
+@media (max-width: 760px) {
+  .fjordHome :is(.story, .supper) {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+  }
+  .fjordHome .supper .plates {
+    grid-area: auto;
+  }
+  .fjordHome .prose .label {
+    margin-bottom: 1.25rem;
+  }
+  .fjordHome .prose p {
+    margin-block: 1rem;
+  }
+  .fjordHome h2 {
+    font-size: clamp(2.8rem, 12vw, 4.2rem);
+  }
+  .fjordHome .trio {
+    gap: 2.75rem;
+    margin-top: 2rem;
+  }
+  .fjordHome .trio a:nth-child(n) {
+    margin: 0;
+  }
+  .fjordHome .trio a:nth-child(n) .frame {
+    aspect-ratio: 1.24;
+  }
+  .fjordHome .trio h3 {
+    margin-top: 1rem;
+    padding-top: 1rem;
+  }
+  .fjordHome .tide {
+    padding-block: 5rem min(58vw, 19rem);
+  }
+  .fjordHome .tide .prose {
+    max-width: 100%;
+  }
+  .fjordHome .tide:before {
+    background: linear-gradient(
+      180deg,
+      #041c1ef0,
+      #041f20a8 52%,
+      transparent 77%
+    );
+  }
+  .fjordHome .tide .frame {
+    inset: 30% 0 -7%;
+  }
+  .fjordHome .tide img {
+    object-position: 68% 50%;
+  }
+}
+@media (max-width: 640px) {
+  .fjordHome .hero {
+    padding-block: clamp(6.65rem, 14.4svh, 9.5rem) max(7.5rem, 15.2svh);
+  }
+  .fjordHome .hero h1 {
+    font-size: clamp(2.65rem, min(15.8vw, 7.1svh), 5rem);
+    line-height: 0.94;
+  }
+  .fjordHome .heroCopy .label {
+    margin-bottom: 1.25rem;
+    letter-spacing: 0.16em;
+    font-size: 0.59rem;
+  }
+  .fjordHome .waterline {
+    width: 32px;
+    gap: 3px;
+  }
+  .fjordHome .hero .actions {
+    margin-top: auto;
+    padding-top: max(7rem, 18svh);
+    gap: 0.65rem;
+    flex-direction: row;
+    align-items: center;
+  }
+  .fjordHome .hero:after {
+    background: linear-gradient(
+      180deg,
+      #071819bd,
+      #06171994 36%,
+      transparent 49%,
+      transparent 64%,
+      #071717a1 79%,
+      #061614b8
+    );
+  }
+  .fjordHome .heroFoot {
+    gap: 0.8rem;
+  }
+  .fjordHome .count {
+    font-size: 0.8rem;
+  }
+  .fjordHome .heroFoot .slides i {
+    width: 32px;
+  }
+  .fjordHome .hero .button {
+    gap: 0.6rem;
+  }
+}
+@media (max-width: 380px) {
+  .fjordHome .hero .actions a {
+    font-size: 0.77rem;
+    gap: 0.4rem;
+  }
+  .fjordHome .hero .button {
+    padding-inline: 0.75rem;
+  }
+  .fjordHome .heroFoot .slides i {
+    width: 22px;
+  }
+  .fjordHome .heroFoot {
+    gap: 0.45rem;
+  }
+}
+@media (max-width: 345px) {
+  .fjordHome .rail {
+    display: none;
+  }
+  .fjordHome .hero .actions a {
+    font-size: 0.74rem;
+    gap: 0.26rem;
+  }
+  .fjordHome .hero .actions {
+    gap: 0.3rem;
+  }
+}
+@media (max-width: 640px) {
+  .fjordHome .slide img.backup {
+    object-position: 84% center;
+  }
+}

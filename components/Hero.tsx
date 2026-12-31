@@ -5,18 +5,38 @@ import { photos } from "@/lib/content";
 import { Arrows } from "./Arrows";
 const scenes = ["fjord", "summit", "aurora"] as const;
 function Panorama({ reflection = false }: { reflection?: boolean }) {
+  const [backup, setBackup] = useState(false);
   return (
     <picture className={reflection ? "water" : "sky"} aria-hidden={reflection}>
-      <source media="(max-width:640px)" srcSet="/assets/fjord-phone.webp" />
-      <img
-        width={1672}
-        height={941}
-        alt={reflection ? "" : photos.fjord[1]}
-        fetchPriority={reflection ? "auto" : "high"}
-        src="/assets/fjord.webp"
-        srcSet="/assets/fjord-mid.webp 1080w, /assets/fjord.webp 1672w"
-        sizes="100vw"
-      />
+      {backup ? (
+        <img
+          className="backup"
+          src="/assets/fjord-sm.webp"
+          width={480}
+          height={270}
+          alt={reflection ? "" : photos.fjord[1]}
+          onError={(event) => {
+            event.currentTarget.hidden = true;
+          }}
+        />
+      ) : (
+        <>
+          <source media="(max-width:640px)" srcSet="/assets/fjord-phone.webp" />
+          <img
+            ref={(img) => {
+              if (img?.complete && !img.naturalWidth) setBackup(true);
+            }}
+            onError={() => setBackup(true)}
+            width={1672}
+            height={941}
+            alt={reflection ? "" : photos.fjord[1]}
+            fetchPriority={reflection ? "auto" : "high"}
+            src="/assets/fjord.webp"
+            srcSet="/assets/fjord-mid.webp 1080w, /assets/fjord.webp 1672w"
+            sizes="100vw"
+          />
+        </>
+      )}
     </picture>
   );
 }
@@ -43,7 +63,10 @@ export function Hero({ children }: { children: ReactNode }) {
                 >
                   {i === 0 ? (
                     <>
-                      <Panorama />
+                      <div className="exposure">
+                        <Panorama />
+                        <div className="firstLight" />
+                      </div>
                       <Panorama reflection />
                     </>
                   ) : (
@@ -57,7 +80,14 @@ export function Hero({ children }: { children: ReactNode }) {
                 </div>
               ),
           )}
-          <div className="inside" aria-hidden="true" />
+          <div className="threshold" aria-hidden="true">
+            <div className="iris">
+              <div className="inside" />
+            </div>
+            <svg viewBox="0 0 1672 941" fill="none">
+              <polygon className="roof" vectorEffect="non-scaling-stroke" />
+            </svg>
+          </div>
         </div>
         {children}
         <div className="heroFoot">
@@ -65,7 +95,12 @@ export function Hero({ children }: { children: ReactNode }) {
             <Icon name="pin" />
             Lyngen, Norway
           </span>
+          <span className="rail" aria-hidden="true" />
           <div className="slides">
+            <span className="viewName" aria-hidden="true">
+              <span className="outsideName">{photos[scenes[active]][0]}</span>
+              <span className="insideName">{photos.chair[0]}</span>
+            </span>
             <span className="count" aria-live="polite">
               0{active + 1}
               <span className="sr"> of 3, {photos[scenes[active]][0]}</span>
