@@ -1,0 +1,121 @@
+{
+  "version": "159.0.8154.113",
+  "errors": [],
+  "held": {
+    "h1": true,
+    "hit": true,
+    "image": 0,
+    "arrival": 0,
+    "overflow": 0
+  },
+  "heldReady": {
+    "h1": true,
+    "hit": true,
+    "image": 836,
+    "arrival": 1,
+    "overflow": 0
+  },
+  "failure": {
+    "h1": true,
+    "hit": true,
+    "image": 480,
+    "arrival": 0,
+    "overflow": 0
+  },
+  "interrupt": {
+    "h1": true,
+    "hit": true,
+    "image": 0,
+    "arrival": 0,
+    "overflow": 0
+  },
+  "interruptReady": {
+    "h1": true,
+    "hit": true,
+    "image": 836,
+    "arrival": 0,
+    "overflow": 0
+  },
+  "releases": [
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    },
+    {
+      "owned": 0,
+      "detached": 0
+    }
+  ]
+}

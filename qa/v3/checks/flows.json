@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-31T10:23:27.959Z",
+  "version": "159.0.8154.113",
+  "passes": [
+    "1440 navigation, reduced motion, carousel wrap, empty filter, reset, details, gallery, preselection",
+    "1440 invalid dates, closure, preservation, guest limits, missing stay, review, edit, totals, demo completion, restart",
+    "1440 season filter, conditions, filtered lightbox arrows and focus return, local contact preview",
+    "390 navigation, reduced motion, carousel wrap, empty filter, reset, details, gallery, preselection",
+    "390 invalid dates, closure, preservation, guest limits, missing stay, review, edit, totals, demo completion, restart",
+    "390 season filter, conditions, filtered lightbox arrows and focus return, local contact preview",
+    "320 navigation, reduced motion, carousel wrap, empty filter, reset, details, gallery, preselection",
+    "320 invalid dates, closure, preservation, guest limits, missing stay, review, edit, totals, demo completion, restart",
+    "320 season filter, conditions, filtered lightbox arrows and focus return, local contact preview",
+    "Server-rendered headline and CTA with JavaScript disabled",
+    "Legacy redirects, 404, local sitemap and robots"
+  ],
+  "errors": []
+}

@@ -30,9 +30,13 @@ This project is a portfolio concept, not a real hospitality business.
 - **Responsive art direction:** dedicated mobile hero artwork, Newsreader typography, DM Sans, warm ivory, forest green and copper accents.
 - **Progressive enhancement:** meaningful server-rendered content, reduced-motion support, responsive images and visible focus states.
 
+## V3 homepage update
+
+A new architectural aperture follows the cabin outline and unfolds into the fireside interior as visitors scroll. The updated editorial composition, arrival choreography and responsive image reveals preserve all seven routes, booking simulation and existing assets. [See the V3 motion review and before/after evidence](AVA-V3-MOTION-REPORT.md).
+
 ## Visual preview
 
-<img src="qa/after/index-1440-fold.jpg" alt="Desktop homepage with Nordic landscape and editorial typography" width="100%" />
+<img src="qa/v3/after/1440.jpg" alt="Desktop homepage with Nordic landscape and editorial typography" width="100%" />
 
 | Stays | Booking |
 | --- | --- |
@@ -40,9 +44,9 @@ This project is a portfolio concept, not a real hospitality business.
 
 | Mobile homepage | Mobile gallery | Mobile booking |
 | --- | --- | --- |
-| <img src="qa/after/index-390-fold.jpg" alt="Mobile homepage" width="220" /> | <img src="qa/after/gallery-390-fold.jpg" alt="Mobile gallery" width="220" /> | <img src="qa/after/book-390-fold.jpg" alt="Mobile booking" width="220" /> |
+| <img src="qa/v3/after/390.jpg" alt="Mobile homepage" width="220" /> | <img src="qa/after/gallery-390-fold.jpg" alt="Mobile gallery" width="220" /> | <img src="qa/after/book-390-fold.jpg" alt="Mobile booking" width="220" /> |
 
-[Desktop overview](qa/overview-1440.jpg) · [Mobile overview](qa/overview-390.jpg) · [Scroll transition](qa/after/crossing.jpg)
+[Desktop overview](qa/v3/checks/after/index-1440.jpg) · [Mobile overview](qa/v3/checks/after/index-390.jpg) · [Scroll transition](qa/v3/scene/50.jpg)
 
 ## Technology
 
